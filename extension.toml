@@ -1,0 +1,7 @@
+id = "ron-lsp"
+name = "RON"
+version = "0.1.0"
+schema_version = 1
+authors = ["Sol Wolf <solwolf05@proton.me>"]
+description = "RON support."
+repository = "https://github.com/solwolf05/zed-ron"
